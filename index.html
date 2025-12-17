@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ms">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Pengurusan Card</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Menggunakan font Google untuk rupa yang lebih premium -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Pengurusan Perbelanjaan</h1>
+            <button id="add-card-btn" class="btn btn-primary">+ Tambah Card</button>
+        </header>
+
+        <div id="cards-container" class="cards-grid">
+            <!-- Card akan ditambah di sini menggunakan JavaScript -->
+        </div>
+    </div>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Tambah Card Baru</h2>
+            <div class="form-group">
+                <label for="new-card-title">Tajuk Card</label>
+                <input type="text" id="new-card-title" placeholder="Masukkan tajuk card">
+            </div>
+            <div class="modal-actions">
+                <button id="cancel-btn" class="btn btn-secondary">Batal</button>
+                <button id="confirm-btn" class="btn btn-primary">Simpan</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="delete-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Padam Card?</h2>
+            <p>Adakah anda pasti mahu memadam card ini? Tindakan ini tidak boleh dikembalikan.</p>
+            <div class="modal-actions">
+                <button id="cancel-delete-btn" class="btn btn-secondary">Batal</button>
+                <button id="confirm-delete-btn" class="btn btn-delete">Padam</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
